@@ -1,5 +1,3 @@
-# Home
-
 Bem-vindo ao Wiki do Monorepo de Sistemas e Pacotes!
 
 Este monorepo foi criado para agrupar diferentes sistemas e pacotes, com foco em:
