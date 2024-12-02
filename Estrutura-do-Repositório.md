@@ -1,4 +1,3 @@
-# Estrutura do Repositório
 
 O monorepo é organizado para facilitar a modularidade e o reuso de pacotes.
 
